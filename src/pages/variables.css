@@ -1,0 +1,20 @@
+:root {
+  --color-dark1: #1B1810;
+  --color-dark2: #2B2517;
+  --color-dark3: #40361F;
+  --color-dark4: #62532F;
+  --color-dark5: #907A46;
+  --color-light1: #C0A664;
+  --color-white: #FFFFFF;
+  --color-accent1: #AF9454;
+  --color-dark6: #564828;
+  --color-dark7: #816B37;
+  --color-dark8: #1B1811;
+  --color-dark9: #625330;
+  --color-darkblue: #1D253E;
+  --color-accent2: #BAA25A;
+  --color-accent3: #BFA562;
+  --color-accent4: #C3AA64;
+  --color-transp: rgba(98, 83, 47, 0.35);
+  --color-light2: #D9D9D9;
+}
